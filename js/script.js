@@ -4,6 +4,25 @@
 document.addEventListener('DOMContentLoaded', async function() {
     console.log('Shas Mehandi website loaded');
 
+    const offerTeaser = document.getElementById('offerTeaser');
+    if (offerTeaser) {
+        let dismissed = false;
+        const closeButton = offerTeaser.querySelector('.offer-teaser-close');
+        const footer = document.querySelector('footer');
+
+        closeButton.addEventListener('click', function() {
+            dismissed = true;
+            offerTeaser.hidden = true;
+        });
+
+        if (footer && 'IntersectionObserver' in window) {
+            const footerObserver = new IntersectionObserver(function(entries) {
+                offerTeaser.hidden = dismissed || entries[0].isIntersecting;
+            });
+            footerObserver.observe(footer);
+        }
+    }
+
     // Carousel functionality with prev/next buttons and image panning
     const carouselSlide = document.querySelector('.carousel-slide');
     const prevBtn = document.querySelector('.prev');

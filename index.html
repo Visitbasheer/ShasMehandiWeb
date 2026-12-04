@@ -7,54 +7,10 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Common Header Section -->
-    <!-- Section 1: Top Bar -->
-    <div class="top-bar">
-        <div class="contact-info">
-            <span><img src="images/email-icon.png" alt="Email"> <a href="mailto:enquiry@shasmehandi.com">enquiry@shasmehandi.com</a></span>
-            <span><img src="images/phone-icon.png" alt="Phone"> <a href="tel:+918015458625">+91 8015458625</a></span>
-        </div>
-        <div class="social-icons">
-            <a href="https://www.facebook.com/profile.php?id=100010412763850&ref=NONE_ig_profile_actions_follow" target="_blank"><img src="images/facebook-icon.png" alt="Facebook"></a>
-            <a href="https://www.instagram.com/shasmehandi_aisha" target="_blank"><img src="images/instagram-icon.png" alt="Instagram"></a>
-            <a href="https://wa.me/918015458625" target="_blank"><img src="images/whatsapp-icon.png" alt="WhatsApp"></a>
-            <a href="https://www.youtube.com/@shasmehandi9004" target="_blank"><img src="images/youtube-icon.png" alt="YouTube"></a>
-        </div>
-    </div>
-
-    <!-- Section 2: Header with Logo and Menu -->
-    <header>
-        <div class="logo">
-            <img src="images/ShasMehandiLogo_Trans.png" alt="Shas Mehandi Logo" class="logo-img">
-        </div>
-        <nav>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul class="menu" id="menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="offers.html">Offers</a></li>
-                <li class="dropdown">
-                    <a href="#" class="dropbtn">Services</a>
-                    <div class="dropdown-content">
-                        <a href="#">Bridal Mehandi</a>
-                        <a href="#">Group Mehandi</a>
-                        <a href="#">Party Mehandi</a>
-                        <a href="#">Mehndi Classes</a>
-                    </div>
-                </li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-            <a href="contact.html" class="book-btn">Book Appointment</a>
-        </nav>
-    </header>
+    <div id="site-header"></div>
 
     <!-- Section 3: Carousel -->
-    <section class="carousel">
+    <section class="carousel" aria-label="Featured henna designs">
         <div class="carousel-container">
             <div class="carousel-slide">
                 
@@ -69,36 +25,31 @@
                 <img src="images/canvas/3.jpeg" alt="Henna Design 3">
                 <img src="images/canvas/4.jpeg" alt="Henna Design 4">
             </div>
+            <div class="carousel-content">
+                <div class="hero-brand">
+                    <h1>Shas Mehandi</h1>
+                    <p class="hero-tagline">Henna by Aisha</p>
+                </div>
+                <p>From bridal mehndi to festive designs, explore detailed patterns and package options with guidance to help you find a style that feels like yours.</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="hero-button hero-button-primary">Book an Appointment</a>
+                    <a href="gallery.html" class="hero-button hero-button-secondary">Explore Gallery</a>
+                </div>
+                <div class="hero-instagram">
+                    <p>Want more henna inspiration? <a href="https://www.instagram.com/shasmehandi_aisha" target="_blank" rel="noopener noreferrer">Follow us on Instagram</a></p>
+                </div>
+            </div>
             <button class="prev">&lt;</button>
             <button class="next">&gt;</button>
         </div>
     </section>
 
-    <!-- Section 4: Services -->
-    <section class="services">
-        <h3>Our Mehandi Services</h3>
-        <div class="service-list">
-            <div class="service">
-                <h4>Bridal Henna</h4>
-                <p>Stunning designs for brides and bridesmaids.</p>
-            </div>
-            <div class="service">
-                <h4>Party Henna</h4>
-                <p>Fun and colorful henna for celebrations.</p>
-            </div>
-            <div class="service">
-                <h4>Mehndi Classes</h4>
-                <p>Learn the art of henna application.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section 5: Achievements -->
+    <!-- Section 4: Achievements -->
     <section class="stats">
         <h3>Our Achievements</h3>
         <div class="stats-list">
             <div class="stat">
-                <h4>14+</h4>
+                <h4>15+</h4>
                 <p>Years of Experience</p>
             </div>
             <div class="stat">
@@ -112,98 +63,145 @@
         </div>
     </section>
 
-    <!-- Section 6: What Makes Us Perfect -->
+    <!-- Section 5: Services -->
+    <section class="services" id="services">
+        <h3>Our Mehandi Services</h3>
+        <div class="service-list">
+            <div class="service">
+                <h4>Bridal Henna</h4>
+                <p>Explore intricate bridal patterns and package options, with time to talk through the designs that feel right for your celebration.</p>
+            </div>
+            <div class="service">
+                <h4>Party &amp; Celebration Henna</h4>
+                <p>Detailed mehndi for guests, family, and non-bridal celebrations. Share your event details to check availability.</p>
+            </div>
+            <div class="service">
+                <h4>Mehndi Classes</h4>
+                <p>Build your mehndi skills with guided practice. Contact us for current class details and availability.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: About -->
+    <section class="about" id="about">
+        <h2>About Shas Mehandi</h2>
+        <p>Mehndi has a cherished place in many Indian weddings, festivals, and auspicious occasions. For many brides, it is a meaningful part of getting ready, bringing together tradition, personal style, and the joy of celebration. At Shas Mehandi, we honor that significance while recognizing that every client and occasion is unique.</p>
+        <p>Shas Mehandi - Henna by Aisha creates beautiful, intricate designs for weddings and other special moments, with care given to each client's preferences and event.</p>
+        <p>With <strong>15+ years of experience</strong>, artist Aisha specializes in bridal henna, party designs, and mehndi classes, bringing traditional artistry and thoughtful design guidance to every appointment.</p>
+        <a class="hero-button hero-button-primary" href="contact.html">Plan Your Appointment</a>
+    </section>
+
+    <!-- Section 7: What Makes Us Special -->
     <section class="features">
-        <h3>What Makes Us Perfect?</h3>
+        <h3>What Makes Us Special</h3>
         <div class="feature-list">
             <div class="feature">
                 <h4>Free Home Trial</h4>
-                <p>Experience our services at your doorstep.</p>
+                <p>Try a henna design at home before your event. Contact us to confirm trial availability in your area.</p>
             </div>
             <div class="feature">
-                <h4>100% Color Guaranteed</h4>
-                <p>Natural henna for the best results.</p>
+                <h4>Natural Henna, Beautiful Color</h4>
+                <p>We use natural henna and offer a 100% color guarantee. Follow our aftercare guidance to help your stain develop well.</p>
             </div>
             <div class="feature">
                 <h4>24/7 Services</h4>
-                <p>Available whenever you need us.</p>
+                <p>Reach out any time to discuss your event. Appointment availability depends on your date and location.</p>
             </div>
         </div>
     </section>
 
-    <!-- Section 7: Testimonials -->
+    <!-- Section 8: Testimonials -->
     <section class="testimonials">
-        <h3>Testimonials</h3>
+        <h3>What Clients Appreciate</h3>
+        <p>Highlights from public Google reviews:</p>
+        <div class="google-rating-summary">
+            <h4>5/5 Google Rating</h4>
+            <a class="hero-button hero-button-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Shas%20Mehandi%20-%20Henna%20By%20Aisha&amp;query_place_id=ChIJZ-ojDCj1qjsRxoXxPk49WE8" target="_blank" rel="noopener noreferrer">View Google Profile</a>
+        </div>
         <div class="testimonial-list">
             <div class="testimonial">
-                <p>"Amazing henna designs! Highly recommend."</p>
-                <cite>- Happy Customer</cite>
+                <h4>Personal Design Guidance</h4>
+                <p>Reviewers mention taking time to discuss suitable patterns and bridal package options before getting started.</p>
+                <cite>Summary of Google review feedback</cite>
             </div>
             <div class="testimonial">
-                <p>"Beautiful work and great service."</p>
-                <cite>- Satisfied Client</cite>
+                <h4>Intricate, Neat Work</h4>
+                <p>Clients highlight detailed bridal designs and neat application for wedding and non-bridal mehndi.</p>
+                <cite>Summary of Google review feedback</cite>
             </div>
         </div>
     </section>
 
-    <!-- Section 8: FAQs -->
-    <section class="faqs">
-        <h3>FAQs</h3>
-        <div class="faq-list">
-            <div class="faq">
-                <h4>How long does henna last?</h4>
-                <p>Typically 1-2 weeks with proper care.</p>
+    <!-- Section 9: Offers -->
+    <section class="offers" id="offers">
+        <h2>Current Offers</h2>
+        <div class="offer-list">
+            <div class="offer">
+                <h3>Bridal Package</h3>
+                <p>Special discount on bridal henna. Contact us for details.</p>
             </div>
-            <div class="faq">
-                <h4>Do you offer home services?</h4>
-                <p>Yes, we provide doorstep services.</p>
+            <div class="offer">
+                <h3>Group Booking</h3>
+                <p>10% off for groups of 5 or more.</p>
             </div>
         </div>
     </section>
 
-    <!-- Section 9: Our Working Area -->
+    <!-- Section 10: Service Areas -->
     <section class="areas">
-        <h3>Our Working Areas</h3>
-        <p>We serve various locations across Tamil nadu. Contact us for availability.</p>
+        <h3>Based in Tiruchirappalli, Tamil Nadu</h3>
+        <p>Enquiries are welcome from the areas below. Travel and appointment availability depend on your event date and location, so please check with us before booking.</p>
         <ul>
             <li>Chennai</li>
-            <li>Trichy</li>
-            <li>Tanjavur</li>
+            <li>Tiruchirappalli (Trichy)</li>
+            <li>Thanjavur</li>
             <li>Karaikudi</li>
             <li>Vellore</li>
         </ul>
+        <a class="hero-button hero-button-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Shas%20Mehandi%20-%20Henna%20By%20Aisha&amp;query_place_id=ChIJZ-ojDCj1qjsRxoXxPk49WE8" target="_blank" rel="noopener noreferrer">View Location on Google Maps</a>
     </section>
 
-    <!-- Common Footer Section -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-column">
-                <h4>About Us</h4>
-                <p>Shas Mehandi provides exquisite henna services.</p>
+    <!-- Section 11: FAQs -->
+    <section class="faqs" id="faqs">
+        <h3>Before You Book</h3>
+        <div class="faq-list">
+            <div class="faq">
+                <h4>Can I discuss the design and package first?</h4>
+                <p>Yes. Share the style you have in mind and your event details so we can talk through suitable patterns and available bridal packages.</p>
             </div>
-            <div class="footer-column">
-                <h4>Useful Links</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+            <div class="faq">
+                <h4>Do you do non-bridal and party mehndi?</h4>
+                <p>Party and non-bridal mehndi are among the services listed on this site. Contact us with your date and group size to check availability.</p>
             </div>
-            <div class="footer-column">
-                <h4>Get in Touch</h4>
-                <p>Phone: <a href="tel:+918015458625">+91 8015458625</a></p>
-                <p>Email: <a href="mailto:enquiry@shasmehandi.com">enquiry@shasmehandi.com</a></p>
+            <div class="faq">
+                <h4>How long will my henna stain last?</h4>
+                <p>Stain results vary by skin, placement, and aftercare. Ask us for care guidance for your appointment.</p>
             </div>
-            <div class="footer-column">
-                <h4>Newsletter</h4>
-                <input type="email" placeholder="Enter your email">
-                <button>Subscribe</button>
+            <div class="faq">
+                <h4>How do I check availability?</h4>
+                <p>Send your event date, location, service, and group size through our <a href="contact.html">contact page</a>. We will confirm the next steps.</p>
             </div>
         </div>
-        <p>&copy; 2026 Shas Mehandi. All rights reserved.</p>
-    </footer>
+    </section>
 
+    <!-- Section 12: Booking Call to Action -->
+    <section class="booking-cta">
+        <h2>Ready to plan your henna?</h2>
+        <p>Share your event date and location to check appointment availability.</p>
+        <a class="hero-button hero-button-primary" href="contact.html">Book an Appointment</a>
+    </section>
+
+    <aside class="offer-teaser" id="offerTeaser" aria-label="Current offers">
+        <div class="offer-teaser-copy">
+            <strong>Current Offers</strong>
+            <span>Bridal discount and 10% off group bookings of 5+</span>
+        </div>
+        <a class="hero-button hero-button-primary" href="contact.html">Enquire Now</a>
+        <button class="offer-teaser-close" type="button" aria-label="Dismiss current offers">&times;</button>
+    </aside>
+
+    <div id="site-footer"></div>
+    <script src="js/site-layout.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
